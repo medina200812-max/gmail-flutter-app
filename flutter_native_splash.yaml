@@ -1,0 +1,9 @@
+flutter_native_splash:
+  color: "#F6F8FC"
+  image: assets/images/gmail_splash_logo.png
+  android: true
+  ios: true
+  web: true
+  fullscreen: false
+  color_dark: "#F6F8FC"
+  image_dark: assets/images/gmail_splash_logo.png
